@@ -1,0 +1,237 @@
+ansible@ansible:~$ ls
+ansible.cfg  nas_create.yml  nfs_create.yml  ontap.yml         roles
+inventory    nas_vars.yml    ontap_vars.yml  role_example.yml
+ansible@ansible:~$ ls -a
+.              .bash_logout    nas_vars.yml    role_example.yml
+..             .bashrc         nfs_create.yml  roles
+.ansible       .cache          ontap_vars.yml  .sudo_as_admin_successful
+ansible.cfg    inventory       ontap.yml       .viminfo
+.bash_history  nas_create.yml  .profile
+ansible@ansible:~$ ls -ltr
+total 36
+-rw-rw-r-- 1 ansible ansible  465 Oct 12  2023 ontap.yml
+-rw-rw-r-- 1 ansible ansible  818 Oct 13  2023 ontap_vars.yml
+-rw-rw-r-- 1 ansible ansible  190 Oct 13  2023 nas_vars.yml
+-rw-rw-r-- 1 ansible ansible 1561 Oct 13  2023 nas_create.yml
+-rw-rw-r-- 1 ansible ansible  268 Oct 13  2023 inventory
+-rw-rw-r-- 1 ansible ansible  334 Oct 13  2023 role_example.yml
+-rw-rw-r-- 1 ansible ansible  199 Oct 13  2023 ansible.cfg
+-rw-rw-r-- 1 ansible ansible 1516 Oct 16  2023 nfs_create.yml
+drwxrwxr-x 3 ansible ansible 4096 Dec 29 07:32 roles
+ansible@ansible:~$ ls -l
+total 36
+-rw-rw-r-- 1 ansible ansible  199 Oct 13  2023 ansible.cfg
+-rw-rw-r-- 1 ansible ansible  268 Oct 13  2023 inventory
+-rw-rw-r-- 1 ansible ansible 1561 Oct 13  2023 nas_create.yml
+-rw-rw-r-- 1 ansible ansible  190 Oct 13  2023 nas_vars.yml
+-rw-rw-r-- 1 ansible ansible 1516 Oct 16  2023 nfs_create.yml
+-rw-rw-r-- 1 ansible ansible  818 Oct 13  2023 ontap_vars.yml
+-rw-rw-r-- 1 ansible ansible  465 Oct 12  2023 ontap.yml
+-rw-rw-r-- 1 ansible ansible  334 Oct 13  2023 role_example.yml
+drwxrwxr-x 3 ansible ansible 4096 Dec 29 07:32 roles
+ansible@ansible:~$ ls -lrs
+total 36
+4 drwxrwxr-x 3 ansible ansible 4096 Dec 29 07:32 roles
+4 -rw-rw-r-- 1 ansible ansible  334 Oct 13  2023 role_example.yml
+4 -rw-rw-r-- 1 ansible ansible  465 Oct 12  2023 ontap.yml
+4 -rw-rw-r-- 1 ansible ansible  818 Oct 13  2023 ontap_vars.yml
+4 -rw-rw-r-- 1 ansible ansible 1516 Oct 16  2023 nfs_create.yml
+4 -rw-rw-r-- 1 ansible ansible  190 Oct 13  2023 nas_vars.yml
+4 -rw-rw-r-- 1 ansible ansible 1561 Oct 13  2023 nas_create.yml
+4 -rw-rw-r-- 1 ansible ansible  268 Oct 13  2023 inventory
+4 -rw-rw-r-- 1 ansible ansible  199 Oct 13  2023 ansible.cfg
+ansible@ansible:~$ cd unistuff
+-bash: cd: unistuff: No such file or directory
+ansible@ansible:~$ mkdir unixstuf
+ansible@ansible:~$ cd  unixstuf
+ansible@ansible:~/unixstuf$ ls -a
+.  ..
+ansible@ansible:~/unixstuf$ cd .
+ansible@ansible:~/unixstuf$ cd ..
+ansible@ansible:~$ pwd
+/home/ansible
+ansible@ansible:~$ cd unixstuf
+ansible@ansible:~/unixstuf$ mkdir backup
+ansible@ansible:~/unixstuf$ ls backup/
+ansible@ansible:~/unixstuf$ ls ~
+ansible.cfg  nas_create.yml  nfs_create.yml  ontap.yml         roles
+inventory    nas_vars.yml    ontap_vars.yml  role_example.yml  unixstuf
+ansible@ansible:~/unixstuf$ ls ~/..
+ansible  user
+ansible@ansible:~/unixstuf$ cd ..
+ansible@ansible:~$ touch science
+ansible@ansible:~$ cp -R ansible/science unixstuf
+cp: cannot stat 'ansible/science': No such file or directory
+ansible@ansible:~$ ls -ltr
+total 40
+-rw-rw-r-- 1 ansible ansible  465 Oct 12  2023 ontap.yml
+-rw-rw-r-- 1 ansible ansible  818 Oct 13  2023 ontap_vars.yml
+-rw-rw-r-- 1 ansible ansible  190 Oct 13  2023 nas_vars.yml
+-rw-rw-r-- 1 ansible ansible 1561 Oct 13  2023 nas_create.yml
+-rw-rw-r-- 1 ansible ansible  268 Oct 13  2023 inventory
+-rw-rw-r-- 1 ansible ansible  334 Oct 13  2023 role_example.yml
+-rw-rw-r-- 1 ansible ansible  199 Oct 13  2023 ansible.cfg
+-rw-rw-r-- 1 ansible ansible 1516 Oct 16  2023 nfs_create.yml
+drwxrwxr-x 3 ansible ansible 4096 Dec 29 07:32 roles
+drwxrwxr-x 3 ansible ansible 4096 Dec 31 04:41 unixstuf
+-rw-rw-r-- 1 ansible ansible    0 Dec 31 04:45 science
+ansible@ansible:~$ cp science unixstuf
+ansible@ansible:~$ ls -ltr
+total 40
+-rw-rw-r-- 1 ansible ansible  465 Oct 12  2023 ontap.yml
+-rw-rw-r-- 1 ansible ansible  818 Oct 13  2023 ontap_vars.yml
+-rw-rw-r-- 1 ansible ansible  190 Oct 13  2023 nas_vars.yml
+-rw-rw-r-- 1 ansible ansible 1561 Oct 13  2023 nas_create.yml
+-rw-rw-r-- 1 ansible ansible  268 Oct 13  2023 inventory
+-rw-rw-r-- 1 ansible ansible  334 Oct 13  2023 role_example.yml
+-rw-rw-r-- 1 ansible ansible  199 Oct 13  2023 ansible.cfg
+-rw-rw-r-- 1 ansible ansible 1516 Oct 16  2023 nfs_create.yml
+drwxrwxr-x 3 ansible ansible 4096 Dec 29 07:32 roles
+-rw-rw-r-- 1 ansible ansible    0 Dec 31 04:45 science
+drwxrwxr-x 3 ansible ansible 4096 Dec 31 04:48 unixstuf
+ansible@ansible:~$ cd /unixstuf
+-bash: cd: /unixstuf: No such file or directory
+ansible@ansible:~$ cd  unixstuf
+ansible@ansible:~/unixstuf$ ls -ltr unixstuf
+ls: cannot access 'unixstuf': No such file or directory
+ansible@ansible:~/unixstuf$ ls -ltr
+total 4
+drwxrwxr-x 2 ansible ansible 4096 Dec 31 04:41 backup
+-rw-rw-r-- 1 ansible ansible    0 Dec 31 04:48 science
+ansible@ansible:~/unixstuf$ mv science unixstuf/
+mv: cannot move 'science' to 'unixstuf/': Not a directory
+ansible@ansible:~/unixstuf$ mv science unixstuf
+ansible@ansible:~/unixstuf$ ls -ltr
+total 4
+drwxrwxr-x 2 ansible ansible 4096 Dec 31 04:41 backup
+-rw-rw-r-- 1 ansible ansible    0 Dec 31 04:48 unixstuf
+ansible@ansible:~/unixstuf$ cd ..
+ansible@ansible:~$ ls -ltr
+total 40
+-rw-rw-r-- 1 ansible ansible  465 Oct 12  2023 ontap.yml
+-rw-rw-r-- 1 ansible ansible  818 Oct 13  2023 ontap_vars.yml
+-rw-rw-r-- 1 ansible ansible  190 Oct 13  2023 nas_vars.yml
+-rw-rw-r-- 1 ansible ansible 1561 Oct 13  2023 nas_create.yml
+-rw-rw-r-- 1 ansible ansible  268 Oct 13  2023 inventory
+-rw-rw-r-- 1 ansible ansible  334 Oct 13  2023 role_example.yml
+-rw-rw-r-- 1 ansible ansible  199 Oct 13  2023 ansible.cfg
+-rw-rw-r-- 1 ansible ansible 1516 Oct 16  2023 nfs_create.yml
+drwxrwxr-x 3 ansible ansible 4096 Dec 29 07:32 roles
+-rw-rw-r-- 1 ansible ansible    0 Dec 31 04:45 science
+drwxrwxr-x 3 ansible ansible 4096 Dec 31 04:50 unixstuf
+ansible@ansible:~$ mv science unixstuf
+ansible@ansible:~$ ls -ltr
+total 40
+-rw-rw-r-- 1 ansible ansible  465 Oct 12  2023 ontap.yml
+-rw-rw-r-- 1 ansible ansible  818 Oct 13  2023 ontap_vars.yml
+-rw-rw-r-- 1 ansible ansible  190 Oct 13  2023 nas_vars.yml
+-rw-rw-r-- 1 ansible ansible 1561 Oct 13  2023 nas_create.yml
+-rw-rw-r-- 1 ansible ansible  268 Oct 13  2023 inventory
+-rw-rw-r-- 1 ansible ansible  334 Oct 13  2023 role_example.yml
+-rw-rw-r-- 1 ansible ansible  199 Oct 13  2023 ansible.cfg
+-rw-rw-r-- 1 ansible ansible 1516 Oct 16  2023 nfs_create.yml
+drwxrwxr-x 3 ansible ansible 4096 Dec 29 07:32 roles
+drwxrwxr-x 3 ansible ansible 4096 Dec 31 04:51 unixstuf
+ansible@ansible:~$ cd unixstuf
+ansible@ansible:~/unixstuf$ ls -ltr
+total 4
+drwxrwxr-x 2 ansible ansible 4096 Dec 31 04:41 backup
+-rw-rw-r-- 1 ansible ansible    0 Dec 31 04:45 science
+-rw-rw-r-- 1 ansible ansible    0 Dec 31 04:48 unixstuf
+ansible@ansible:~/unixstuf$ cd ..
+ansible@ansible:~$ touch file1
+ansible@ansible:~$ vim file2
+ansible@ansible:~$ mv file1 file2 backup/
+mv: target 'backup/' is not a directory
+ansible@ansible:~$ mv file1 file2 backup
+mv: target 'backup' is not a directory
+ansible@ansible:~$ mkdir directory1
+ansible@ansible:~$ mv file1 file2 directory1/
+ansible@ansible:~$ cd directory1
+ansible@ansible:~/directory1$ ls
+file1  file2
+ansible@ansible:~/directory1$ cd ~
+ansible@ansible:~$ ls backuo
+ls: cannot access 'backuo': No such file or directory
+ansible@ansible:~$ ls backup
+ls: cannot access 'backup': No such file or directory
+ansible@ansible:~$ ls unixstuf
+backup  science  unixstuf
+ansible@ansible:~$ cd directory1
+ansible@ansible:~/directory1$ rm -f file1
+ansible@ansible:~/directory1$ mkdir dic2
+ansible@ansible:~/directory1$ ls
+dic2  file2
+ansible@ansible:~/directory1$ rmdir dic2
+ansible@ansible:~/directory1$ ls
+file2
+ansible@ansible:~/directory1$ cat file2
+
+hi peehu
+2026 comes in 24 hr
+
+ansible@ansible:~/directory1$ head file2
+
+hi peehu
+2026 comes in 24 hr
+
+ansible@ansible:~/directory1$ vim file2
+ansible@ansible:~/directory1$ head file2
+
+hi peehu
+2026 comes in 24 hr
+1
+2
+3
+5
+8
+99
+77
+ansible@ansible:~/directory1$ tail file2
+3
+5
+8
+99
+77
+557
+4567
+43
+896
+
+ansible@ansible:~/directory1$ less file2
+ansible@ansible:~/directory1$ grep peehu file2
+hi peehu
+ansible@ansible:~/directory1$ grep -i hi file2
+hi peehu
+ansible@ansible:~/directory1$ grep --color -i hi file2
+hi peehu
+ansible@ansible:~/directory1$ grep -i 'comes in' file2
+2026 comes in 24 hr
+ansible@ansible:~/directory1$ grep -n  'comes in' file2
+3:2026 comes in 24 hr
+ansible@ansible:~/directory1$ wc -l  file2
+15 file2
+ansible@ansible:~/directory1$ wc -w  file2
+18 file2
+ansible@ansible:~/directory1$ wc -m  file2
+65 file2
+ansible@ansible:~/directory1$ echo "heloo world'
+> echo "heloo world'
+> echo "heloo world'
+echo "heloo world">file2
+heloo world'
+echo heloo world
+echo "heloo world
+ansible@ansible:~/directory1$ cat file2
+heloo world
+ansible@ansible:~/directory1$ vim file2
+ansible@ansible:~/directory1$ echo "cutie">>file2
+ansible@ansible:~/directory1$ cat file2
+heloo world
+3
+76
+89
+57
+good morrning
+life is good
+cutie
